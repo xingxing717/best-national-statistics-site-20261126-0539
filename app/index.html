@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan in Numbers — National Statistics Atlas</title>
+<meta name="description" content="An independent atlas of Japan's national statistics: population, economy, labour, prices, trade and regions, with every figure sourced and dated.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">JN</span>
+      <span class="brand-text"><strong>Japan in Numbers</strong><span>National Statistics Atlas</span></span>
+    </a>
+    <p class="topbar-note">Independent atlas &middot; Figures as published &middot; Updated Nov 2026</p>
+  </div>
+  <nav class="mainnav" aria-label="Sections">
+    <div class="wrap nav-in" id="mainNav">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/labour" data-route="labour">Labour</a>
+      <a href="#/prices" data-route="prices">Prices</a>
+      <a href="#/trade" data-route="trade">Trade</a>
+      <a href="#/regions" data-route="regions">Regions</a>
+      <a href="#/tables" data-route="tables">Data tables</a>
+      <a href="#/methodology" data-route="methodology">Methodology</a>
+    </div>
+  </nav>
+</header>
+<main class="wrap" id="app" aria-live="polite"></main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>Japan in Numbers</strong> is an independent, unofficial statistics atlas. It is not affiliated with
+    the Statistics Bureau of Japan, the Cabinet Office, the Bank of Japan or any government body. Every figure on this
+    site names its publisher and reference year; see <a href="#/methodology">Methodology &amp; sources</a>.</p>
+    <p class="fine">All data shown was published by its source before November 2026. Figures are rounded as published;
+    yen figures use the source's own conversion where a dollar figure is shown. This site works fully offline.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
